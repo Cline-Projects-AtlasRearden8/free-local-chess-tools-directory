@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+ascale_chess_tools/__init__.py
+ascale_chess_tools/directory.py
+ascale_chess_tools.egg-info/PKG-INFO
+ascale_chess_tools.egg-info/SOURCES.txt
+ascale_chess_tools.egg-info/dependency_links.txt
+ascale_chess_tools.egg-info/top_level.txt
+tests/test_directory.py
